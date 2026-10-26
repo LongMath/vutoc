@@ -130,28 +130,7 @@
                                         "ten": "(Đang cập nhật)",
                                         "doi": 9,
                                         "do_tin_cay": "thap",
-                                        "con": [
-                                          {
-                                            "ten": "(Đang cập nhật)",
-                                            "doi": 10,
-                                            "do_tin_cay": "cao",
-                                            "con": [
-                                              {
-                                                "ten": "(Đang cập nhật)",
-                                                "doi": 11,
-                                                "do_tin_cay": "cao",
-                                                "con": [
-                                                  {
-                                                    "ten": "(Đang cập nhật)",
-                                                    "doi": 12,
-                                                    "do_tin_cay": "cao",
-                                                    "con": []
-                                                  }
-                                                ]
-                                              }
-                                            ]
-                                          }
-                                        ]
+                                        "con": []
                                       }
                                     ]
                                   },
@@ -839,12 +818,12 @@
                                     "do_tin_cay": "cao",
                                     "con": [
                                       {
-                                        "ten": "Vũ Tiến",
+                                        "ten": "Vũ Khá",
                                         "doi": 9,
                                         "do_tin_cay": "cao",
                                         "con": [
                                           {
-                                            "ten": "Vũ Đăng",
+                                            "ten": "Vũ Khôi",
                                             "doi": 10,
                                             "do_tin_cay": "cao",
                                             "con": []
@@ -852,12 +831,12 @@
                                         ]
                                       },
                                       {
-                                        "ten": "Vũ Khá",
+                                        "ten": "Vũ Tiến",
                                         "doi": 9,
                                         "do_tin_cay": "cao",
                                         "con": [
                                           {
-                                            "ten": "Vũ Khôi",
+                                            "ten": "Vũ Đăng",
                                             "doi": 10,
                                             "do_tin_cay": "cao",
                                             "con": []
